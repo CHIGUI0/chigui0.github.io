@@ -82,7 +82,7 @@
 - title: "HuatuoGPT-Vision, Towards Injecting Medical Visual Knowledge into Multimodal LLMs at Scale"
   url: "https://arxiv.org/abs/2406.19280"
   venue: "EMNLP 2024"
-  authors: "Junying Chen, Chi Gui, Anningzhe Gao, Shunian Chen, Guiming Hardy Chen, Xidong Wang, Ruifei Zhang, Zhenyang Cai, Ke Ji, Guangjun Yu, Xiang Wan, Benyou Wang"
+  authors: "Junying Chen, Chi Gui, Ruyi Ouyang, Anningzhe Gao, Shunian Chen, Guiming Hardy Chen, Xidong Wang, Ruifei Zhang, Zhenyang Cai, Ke Ji, Guangjun Yu, Xiang Wan, Benyou Wang"
   summary: "Builds PubMedVision, a dataset of 1.3 million medical visual question-answer samples refined from PubMed image-text pairs with GPT-4V, and uses it to train HuatuoGPT-Vision, a 34B medical multimodal model."
   image: "images/pubs/huatuogpt-vision.jpg"
   alt: "Part of Figure 2 of the paper: an abdominal CT image from a PubMed paper with its caption and inline mention"
