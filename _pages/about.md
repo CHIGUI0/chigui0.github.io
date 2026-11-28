@@ -23,11 +23,9 @@ redirect_from:
 <h1 class="intro-name">Chi Gui <span class="intro-name-zh">桂驰</span></h1>
 <p class="intro-role">Incoming Ph.D. student, Computer Science, Northwestern University</p>
 
-I am an incoming Ph.D. student in Computer Science at Northwestern University, where I will work with Prof. [Manling Li](https://limanling.github.io/).
+I am an incoming Ph.D. student in Computer Science at Northwestern University, where I will work with Prof. [Manling Li](https://limanling.github.io/). I received my M.S. from the University of Illinois Urbana-Champaign, advised by Prof. [Vikram Adve](https://vikram.cs.illinois.edu/), and my B.S. from the Chinese University of Hong Kong, Shenzhen, mentored by Prof. [Benyou Wang](https://wabyking.github.io/old.html).
 
-I study how to evaluate and improve AI agents. Most of my current work measures what general-purpose AI agents can do with robots in simulation: whether an agent can read a robot's interface, write and train control programs for it, and get better from one attempt to the next. I am also interested in how AI-generated content affects people's work, in particular how unnecessary content and poor organization change editing effort, work quality, and user experience.
-
-Previously, I completed my M.S. in Computer Science at the University of Illinois Urbana-Champaign, advised by Prof. [Vikram Adve](https://vikram.cs.illinois.edu/), and my B.S. in Computer Science and Engineering at the Chinese University of Hong Kong, Shenzhen, where I was mentored by Prof. [Benyou Wang](https://wabyking.github.io/old.html).
+My research interests are embodied AI, agentic embodied systems, and reinforcement learning.
 
 <div class="btn-row intro-links">
 <a class="link-btn" href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
