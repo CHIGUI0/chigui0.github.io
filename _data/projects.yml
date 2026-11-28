@@ -1,0 +1,33 @@
+# Current projects, shown as large cards.
+# image: path relative to the site root; badge: small label on the image (optional).
+
+- title: "Embodied Olympics"
+  url: "https://olympics.embodied-first-exam.ai/"
+  type: "Benchmark · AI agents × robot sports (simulation)"
+  status: "In progress"
+  image: "images/projects/embodied-olympics.jpg"
+  alt: "Simulated humanoid robots in red and blue jerseys playing soccer in front of a goal"
+  description: >-
+    Embodied Olympics is a recurring sports competition for AI agents, played in simulation.
+    Each agent writes, tests and improves the software that drives a robot athlete, then competes
+    in real-time physics in sports such as humanoid soccer, table tennis and badminton.
+    It measures how AI agents develop, operate and keep improving robot systems through competition.
+  links:
+    - label: "Website"
+      url: "https://olympics.embodied-first-exam.ai/"
+
+- title: "Embodied First Exam"
+  url: "https://embodied-first-exam.ai/"
+  type: "Benchmark · coding agents × robot tasks (simulation)"
+  status: "Released"
+  image: "images/projects/embodied-first-exam.jpg"
+  alt: "Embodied First Exam title over a grid of simulated robot scenes from its benchmark suites"
+  description: >-
+    Embodied First Exam is a benchmark that tests coding agents on 1,156 robot tasks in 35 suites
+    with 47 robots. For each task the agent chooses how to control the robot: directly, by writing
+    control code, or by training a policy. A verifier outside the agent's control grades each result.
+  links:
+    - label: "Website"
+      url: "https://embodied-first-exam.ai/"
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2611.12177"

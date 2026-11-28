@@ -1,0 +1,17 @@
+# News, newest first. "date" is a free-text label (use the year only when the month is not known).
+# Text may contain Markdown links.
+
+- date: "2026-11"
+  text: "Released the **Embodied First Exam**, a benchmark of 1,156 robot tasks for coding agents ([website](https://embodied-first-exam.ai/), [arXiv:2611.12177](https://arxiv.org/abs/2611.12177))."
+
+- date: "2026-09"
+  text: "Started my Ph.D. in Computer Science at Northwestern University."
+
+- date: "2026"
+  text: "**AgriManager** was accepted to NeurIPS 2026."
+
+- date: "2026"
+  text: "**RAGEN-2** was accepted to ICML 2026 as an Oral presentation."
+
+- date: "2025"
+  text: "**MIRAGE** appeared at the NeurIPS 2025 Datasets & Benchmarks Track."

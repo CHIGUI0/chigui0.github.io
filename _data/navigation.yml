@@ -1,13 +1,16 @@
-# main links links
+# Top navigation: in-page anchors on the homepage.
 main:
   - title: "About Me"
-    url: "/#about-me"
+    url: "#about-me"
+
+  - title: "News"
+    url: "#news"
 
   - title: "Projects"
-    url: "/#-current-projects"
+    url: "#projects"
 
   - title: "Publications"
-    url: "/#-publications"
+    url: "#publications"
 
   - title: "Education"
-    url: "/#-education"
+    url: "#education"
