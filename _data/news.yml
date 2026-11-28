@@ -1,0 +1,14 @@
+# News, newest first. "date" is the year and month (YYYY-MM).
+# Text may contain Markdown links.
+
+- date: "2026-11"
+  text: "Released the **Embodied First Exam**, a benchmark of 1,156 robot tasks for coding agents ([website](https://embodied-first-exam.ai/), [arXiv:2611.12177](https://arxiv.org/abs/2611.12177), [code](https://github.com/mll-lab-nu/embodied-first-exam))."
+
+- date: "2026-09"
+  text: "**AgriManager** was accepted to the NeurIPS 2026 Evaluations & Datasets Track ([arXiv:2611.28844](https://arxiv.org/abs/2611.28844), [project page](https://agrimanager-framework.github.io/), [code](https://github.com/AgriManager-Framework/AgriManager))."
+
+- date: "2026-04"
+  text: "**RAGEN-2** was accepted to ICML 2026 as an Oral ([arXiv:2604.06268](https://arxiv.org/abs/2604.06268), [project page](https://ragen-ai.github.io/), [code](https://github.com/RAGEN-AI/RAGEN))."
+
+- date: "2025-09"
+  text: "**MIRAGE** was accepted to the NeurIPS 2025 Datasets & Benchmarks Track ([arXiv:2506.20100](https://arxiv.org/abs/2506.20100), [project page](https://mirage-benchmark.github.io/), [code](https://github.com/MIRAGE-Benchmark/MIRAGE-Benchmark))."

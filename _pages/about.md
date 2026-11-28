@@ -2,7 +2,7 @@
 permalink: /
 title: ""
 excerpt: ""
-author_profile: true
+author_profile: false
 redirect_from: 
   - /about/
   - /about.html
@@ -17,44 +17,43 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I'm Chi Gui. I am an incoming Ph.D. student in Computer Science at Northwestern University, where I will work with Prof. [Manling Li](https://limanling.github.io/).
+<div class="intro">
+<img class="intro-photo" src="{{ site.author.avatar }}" alt="Portrait of Chi Gui">
+<div class="intro-body" markdown="1">
+<h1 class="intro-name">Chi Gui <span class="intro-name-zh">桂驰</span></h1>
+<p class="intro-role">Incoming Ph.D. student, Computer Science, Northwestern University</p>
 
-My current research focuses on how AI-generated content affects people’s work and interaction with technology, particularly how unnecessary content and poor organization influence editing effort, work quality, and user experience.
+I am an incoming Ph.D. student in Computer Science at Northwestern University, where I will work with Prof. [Manling Li](https://limanling.github.io/). I received my M.S. from the University of Illinois Urbana-Champaign, advised by Prof. [Vikram Adve](https://vikram.cs.illinois.edu/), and my B.S. from the Chinese University of Hong Kong, Shenzhen, mentored by Prof. [Benyou Wang](https://wabyking.github.io/old.html).
 
-Previously, I completed my M.S. in Computer Science at the University of Illinois Urbana-Champaign, advised by Prof. [Vikram Adve](https://vikram.cs.illinois.edu/). Before that, I received my B.S. in Computer Science and Engineering from the Chinese University of Hong Kong, Shenzhen, where I was mentored by Prof. [Benyou Wang](https://wabyking.github.io/old.html).
+My research interests are embodied AI, agentic embodied systems, and reinforcement learning.
 
-<!-- # 🔬 Research
+<div class="btn-row intro-links">
+<a class="link-btn" href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+<a class="link-btn" href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
+<a class="link-btn" href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+<a class="link-btn" href="https://x.com/{{ site.author.twitter }}"><i class="fab fa-twitter" aria-hidden="true"></i> X (Twitter)</a>
+</div>
+</div>
+</div>
 
-My research aims to build **grounded and generalizable agents** that learn from
-continuous interaction with the world. I focus on how reinforcement learning can
-shape reasoning behaviors for reliable long-horizon decision-making. My interests
-include:
+# News {#news}
 
-- **Reasoning-Centric RL 🧠**: Eliciting robust reasoning through
-  multi-turn and long-horizon reinforcement learning.
-- **Interactive Agents 🔍**: Enabling agents to actively seek information and decide
-  when to ask, reason, or act under incomplete inputs.
-- **Multi-Agent Learning 🤝**: Studying RL for collaborative multi-agent settings. -->
+{% include news.html %}
 
+# Current Projects {#projects}
 
-# 📝 Publications 
-\* indicates equal contribution.
+{% include project-cards.html %}
 
-- [“RAGEN-2: Reasoning Collapse in Agentic RL”](https://arxiv.org/abs/2604.06268), Zihan Wang *, **Chi Gui** *, Xing Jin *, Qineng Wang *, Licheng Liu *, Kangrui Wang, Shiqi Chen, Linjie Li, Zhengyuan Yang, Pingyue Zhang, Yiping Lu, Jiajun Wu, Li Fei-Fei, Lijuan Wang, Yejin Choi, Manling Li, ICML, 2026
+# Publications {#publications}
 
-- [“MIRAGE: A Benchmark for Multimodal Information-Seeking and Reasoning in Agricultural Expert-Guided Conversations”](https://arxiv.org/abs/2506.20100), Vardhan Dongre *, **Chi Gui** *, Shubham Garg, Hooshang Nayyeri, Gokhan Tur, Dilek Hakkani-Tür, Vikram S. Adve, NeurIPS Datasets & Benchmarks Track, 2025
+{% include publication-cards.html %}
 
-- [“COD, Towards an Interpretable and Controllable Medical Agent using Chain of Diagnosis”](https://arxiv.org/abs/2407.13301), Junying Chen *, **Chi Gui** *, Anningzhe Gao, Ke Ji, Xidong Wang, Xiang Wan, Benyou Wang, ACL Findings, 2025
-  
-- [“HuatuoGPT-Vision, Towards Injecting Medical Visual Knowledge into Multimodal LLMs at Scale”](https://arxiv.org/abs/2406.19280), Junying Chen, **Chi Gui**, Anningzhe Gao, Shunian Chen, Guiming Hardy Chen, Xidong Wang, Ruifei Zhang, Zhenyang Cai, Ke Ji, Guangjun Yu, Xiang Wan, Benyou Wang, Proceeding of EMNLP, 2024
+# Education {#education}
 
-- [“Joint Optimization of Speaker Extraction and Diarization”](https://drive.google.com/file/d/10RNzRyDHseDmn73n-YiQn1zLFi9ueX17/view), Junyi Ao, **Chi Gui**, Meng Ge, Jingru Lin, Shuai Wang, Haizhou Li, Proceeding of National Conference on Man-Machine Speech Communication, 2023
+<ul class="edu-list">
+<li><span class="edu-years">Incoming</span><span class="edu-text"><strong>Ph.D. in Computer Science</strong>, Northwestern University. Advisor: Prof. Manling Li.</span></li>
+<li><span class="edu-years">2024.08 – 2026.05</span><span class="edu-text"><strong>M.S. in Computer Science</strong>, University of Illinois Urbana-Champaign. Advisor: Prof. Vikram Adve.</span></li>
+<li><span class="edu-years">2020.09 – 2024.05</span><span class="edu-text"><strong>B.S. in Computer Science and Engineering</strong>, The Chinese University of Hong Kong, Shenzhen. Mentor: Prof. Benyou Wang.</span></li>
+</ul>
 
-# 📖 Education
-
-* **2026.09 - present**, Ph.D. in Computer Science, Northwestern University.
-* **2024.08 - 2026.05**, M.S. in Computer Science, University of Illinois Urbana-Champaign.
-* **2020.09 - 2024.05**, B.S. in Computer Science and Engineering, The Chinese University of Hong Kong, Shenzhen.
-
-# 💻 Internships
-- *2023.06 - 2023.09*, Hopesen, Shenzhen, China.
+{% include media-motion.html %}
