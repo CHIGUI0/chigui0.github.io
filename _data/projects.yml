@@ -1,12 +1,14 @@
 # Current projects, shown as large cards.
-# image: path relative to the site root; badge: small label on the image (optional).
+# image: path relative to the site root (also the video poster and fallback).
+# video (optional): short muted looping clip shown in the card; status: small label on the image.
 
 - title: "Embodied Olympics"
   url: "https://olympics.embodied-first-exam.ai/"
   type: "Benchmark · AI agents × robot sports (simulation)"
   status: "In progress"
   image: "images/projects/embodied-olympics.jpg"
-  alt: "Simulated humanoid robots in red and blue jerseys playing soccer in front of a goal"
+  video: "images/projects/embodied-olympics.mp4"
+  alt: "Simulated humanoid robots in red and blue jerseys playing soccer: a dribble, a tackle and a shot on goal"
   description: >-
     Embodied Olympics is a recurring sports competition for AI agents, played in simulation.
     Each agent writes, tests and improves the software that drives a robot athlete, then competes
@@ -21,7 +23,8 @@
   type: "Benchmark · coding agents × robot tasks (simulation)"
   status: "Released"
   image: "images/projects/embodied-first-exam.jpg"
-  alt: "Embodied First Exam title over a grid of simulated robot scenes from its benchmark suites"
+  video: "images/projects/embodied-first-exam.mp4"
+  alt: "Embodied First Exam title over a grid of robot scenes, followed by robot arms assembling a wooden part, a humanoid shooting a basketball and a humanoid playing table tennis"
   description: >-
     Embodied First Exam is a benchmark that tests coding agents on 1,156 robot tasks in 35 suites
     with 47 robots. For each task the agent chooses how to control the robot: directly, by writing

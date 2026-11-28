@@ -1,7 +1,7 @@
 <div class="card-list">
 {%- for p in site.data.projects %}
 <div class="card card--project">
-<a class="card-media" href="{{ p.url }}" aria-label="{{ p.title }} website"><img src="{{ p.image }}" alt="{{ p.alt }}" loading="lazy">{% if p.status %}<span class="card-badge">{{ p.status }}</span>{% endif %}</a>
+{% include card-media.html item=p badge=p.status %}
 <div class="card-body">
 <div class="card-pills"><span class="pill">{{ p.type }}</span></div>
 <h3 class="card-title"><a href="{{ p.url }}">{{ p.title }}</a></h3>

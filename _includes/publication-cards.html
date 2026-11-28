@@ -3,7 +3,7 @@
 {%- for p in site.data.publications %}
 {%- assign authors = p.authors | replace: " *", "<sup>*</sup>" | replace: "Chi Gui", "<strong>Chi Gui</strong>" %}
 <div class="card card--pub">
-<a class="card-media" href="{{ p.url }}" aria-label="{{ p.title }}"><img src="{{ p.image }}" alt="{{ p.alt }}" loading="lazy">{% if p.role %}<span class="card-badge">{{ p.role }}</span>{% endif %}</a>
+{% include card-media.html item=p %}
 <div class="card-body">
 <h3 class="card-title"><a href="{{ p.url }}">{{ p.title }}</a></h3>
 <div class="card-pills"><span class="pill">{{ p.venue }}</span>{% if p.highlight %}<span class="pill pill--hl">{{ p.highlight }}</span>{% endif %}{% if p.note %}<span class="pill-note">{{ p.note }}</span>{% endif %}</div>

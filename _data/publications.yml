@@ -1,6 +1,6 @@
 # Publications, newest first.
 # authors: plain text; "Chi Gui" is set in bold automatically and " *" marks equal contribution.
-# role: label shown on the thumbnail (leave empty for none).
+# video (optional): short muted clip shown in place of the image; image stays as poster and fallback.
 # venue: main venue pill; highlight: extra highlighted pill (e.g. Oral); note: smaller text after the pills.
 
 - title: "Embodied First Exam"
@@ -19,14 +19,16 @@
       url: "https://github.com/mll-lab-nu/embodied-first-exam"
 
 - title: "AgriManager: A Framework and Benchmark for LLM-RL Generalization in Agricultural Management"
-  url: "https://agrimanager-framework.github.io/"
+  url: "https://arxiv.org/abs/2611.28844"
   venue: "NeurIPS 2026"
   note: "Evaluations & Datasets Track"
   authors: "Chi Gui, Junwen Zheng, Ritwik Nigam, Qianlan Yang, Meagan Lang, Vardhan Dongre, Jeremiah Barr, Yu-Xiong Wang, Vikram Adve"
-  summary: "A framework that trains language-model agents with reinforcement learning across three crop simulators (DSSAT, WOFOST and Cycles), and tests whether they still manage a farm well when the weather, crops and prices change, and when the farm's observations, actions or goals change."
+  summary: "Formalizes schema shift in agricultural management: the observations, actions or objective that a policy sees change between training and deployment. AgriManager trains prompt-conditioned LLM policies with RL across three crop simulators (DSSAT, WOFOST and Cycles) and tests them on a three-tier ladder, from weather, crop and price changes to single-axis and compositional schema shifts."
   image: "images/pubs/agrimanager.jpg"
-  alt: "Project page illustration: an RL-trained LLM agent decides when to fertilize and irrigate a maize field over one season"
+  alt: "Schema shift illustration from the project page: the observation, action and reward interface changes between training and test, for example full to partial observation, nitrogen and water to nitrogen only, yield to profit"
   links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2611.28844"
     - label: "Project page"
       url: "https://agrimanager-framework.github.io/"
     - label: "Code"
@@ -39,7 +41,7 @@
   authors: "Zihan Wang *, Chi Gui *, Xing Jin *, Qineng Wang *, Licheng Liu *, Kangrui Wang, Shiqi Chen, Linjie Li, Zhengyuan Yang, Pingyue Zhang, Yiping Lu, Jiajun Wu, Li Fei-Fei, Lijuan Wang, Yejin Choi, Manling Li"
   summary: "Shows that language-model agents trained with multi-turn reinforcement learning can fall into template collapse, where their reasoning looks varied but ignores the input. The paper measures this with mutual information and proposes SNR-Aware Filtering, which improves both input dependence and task performance."
   image: "images/pubs/ragen-2.jpg"
-  alt: "Figure from the paper: input-grounded reasoning compared with template collapse, where an agent gives the same generic answers for different game boards"
+  alt: "Template Collapse panel from the paper's Figure 1: two different game boards receive the same generic reasoning, such as Avoid getting stuck and Plan your steps carefully"
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2604.06268"
@@ -55,7 +57,7 @@
   authors: "Vardhan Dongre *, Chi Gui *, Shubham Garg, Hooshang Nayyeri, Gokhan Tur, Dilek Hakkani-Tür, Vikram S. Adve"
   summary: "A benchmark built from over 35,000 real conversations between users and agricultural experts, with photos, that tests whether vision-language models can identify plants, pests and diseases, ask for missing information, and give management advice."
   image: "images/pubs/mirage.jpg"
-  alt: "Example from the MIRAGE project page: three photos of a honeysuckle vine with a user's question about leaf spots and an expert's answer"
+  alt: "Example from the MIRAGE project page: a user's photo of an orange butterfly on a leaf with the question, ID help: Is this a checkerspot?"
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2506.20100"
@@ -70,7 +72,7 @@
   authors: "Junying Chen *, Chi Gui *, Anningzhe Gao, Ke Ji, Xidong Wang, Xiang Wan, Benyou Wang"
   summary: "Chain-of-Diagnosis makes medical diagnosis by language models easier to follow: the model reasons in steps that mirror a physician's and reports its confidence in each candidate disease. The resulting DiagnosisGPT can diagnose 9,604 diseases."
   image: "images/pubs/cod.jpg"
-  alt: "Figure from the paper: the five steps of a Chain-of-Diagnosis response to a patient with tooth pain, and how its training data is generated"
+  alt: "Figure 1 of the paper: a patient reports a runny nose and phlegm, the doctor asks about a sore throat and then suggests rhinitis"
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2407.13301"
@@ -83,7 +85,7 @@
   authors: "Junying Chen, Chi Gui, Anningzhe Gao, Shunian Chen, Guiming Hardy Chen, Xidong Wang, Ruifei Zhang, Zhenyang Cai, Ke Ji, Guangjun Yu, Xiang Wan, Benyou Wang"
   summary: "Builds PubMedVision, a dataset of 1.3 million medical visual question-answer samples refined from PubMed image-text pairs with GPT-4V, and uses it to train HuatuoGPT-Vision, a 34B medical multimodal model."
   image: "images/pubs/huatuogpt-vision.jpg"
-  alt: "Figure from the paper: medical images and captions from PubMed papers are reformatted by a multimodal model into question-answer data for PubMedVision"
+  alt: "Part of Figure 2 of the paper: an abdominal CT image from a PubMed paper with its caption and inline mention"
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2406.19280"

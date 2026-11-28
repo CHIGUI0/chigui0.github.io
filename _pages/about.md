@@ -56,3 +56,5 @@ Previously, I completed my M.S. in Computer Science at the University of Illinoi
 <li><span class="edu-years">2024.08 – 2026.05</span><span class="edu-text"><strong>M.S. in Computer Science</strong>, University of Illinois Urbana-Champaign. Advisor: Prof. Vikram Adve.</span></li>
 <li><span class="edu-years">2020.09 – 2024.05</span><span class="edu-text"><strong>B.S. in Computer Science and Engineering</strong>, The Chinese University of Hong Kong, Shenzhen. Mentor: Prof. Benyou Wang.</span></li>
 </ul>
+
+{% include media-motion.html %}
