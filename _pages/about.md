@@ -25,7 +25,7 @@ redirect_from:
 
 I am an incoming Ph.D. student in Computer Science at Northwestern University, where I will work with Prof. [Manling Li](https://limanling.github.io/). I received my M.S. from the University of Illinois Urbana-Champaign, advised by Prof. [Vikram Adve](https://vikram.cs.illinois.edu/), and my B.S. from the Chinese University of Hong Kong, Shenzhen, mentored by Prof. [Benyou Wang](https://wabyking.github.io/old.html).
 
-My research interests are embodied AI, agentic embodied systems, and reinforcement learning.
+My research interests are agentic robotics and reinforcement learning: how general-purpose AI agents develop, operate, and continually improve robot systems.
 
 <div class="btn-row intro-links">
 <a class="link-btn" href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
