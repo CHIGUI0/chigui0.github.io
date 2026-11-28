@@ -31,6 +31,7 @@ My research interests are embodied AI, agentic embodied systems, and reinforceme
 <a class="link-btn" href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
 <a class="link-btn" href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
 <a class="link-btn" href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+<a class="link-btn" href="https://x.com/{{ site.author.twitter }}"><i class="fab fa-twitter" aria-hidden="true"></i> X (Twitter)</a>
 </div>
 </div>
 </div>
