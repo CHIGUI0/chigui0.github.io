@@ -31,7 +31,7 @@ My research interests are agentic robotics and reinforcement learning: how gener
 <a class="link-btn" href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
 <a class="link-btn" href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
 <a class="link-btn" href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-<a class="link-btn" href="https://x.com/{{ site.author.twitter }}"><i class="fab fa-twitter" aria-hidden="true"></i> X (Twitter)</a>
+<a class="link-btn" href="https://x.com/{{ site.author.twitter }}"><svg class="x-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg> X</a>
 </div>
 </div>
 </div>

@@ -331,3 +331,6 @@
     flex-basis: auto;
   }
 }
+
+/* X logo in the link row (the icon font predates it) */
+.link-btn .x-icon { vertical-align: -1px; margin-right: 2px; }
