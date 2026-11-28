@@ -39,7 +39,7 @@ include:
 
 # 🚀 Current Projects
 
-- **[Embodied Olympics](http://www.mll.lab.northwestern.edu/embodied-agent-olympics/)**: a benchmark in which AI agents act as engineers for simulated robots that play sports. Each agent writes and tunes the control program for its robot, then the programs compete in matches such as soccer, table tennis, and badminton. We use it to study how well agents build working robot skills and how much they improve over a series of matches.
+- **[Embodied Olympics](https://olympics.embodied-first-exam.ai/)**: a benchmark in which AI agents act as engineers for simulated robots that play sports. Each agent writes and tunes the control program for its robot, then the programs compete in matches such as soccer, table tennis, and badminton. We use it to study how well agents build working robot skills and how much they improve over a series of matches.
 
 - **[Embodied First Exam](https://embodied-first-exam.ai/)** ([arXiv:2611.12177](https://arxiv.org/abs/2611.12177)): an agentic robotics benchmark that tests coding agents on 1,156 robot tasks in 35 suites with 47 robots. An agent may control the robot directly, write code, or train a policy.
 
