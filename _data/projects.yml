@@ -6,12 +6,12 @@
   type: "Benchmark · AI agents × robot sports (simulation)"
   status: "In progress"
   image: "images/projects/embodied-olympics.jpg"
-  alt: "Simulated humanoid robots in red and blue jerseys playing soccer: a dribble, a tackle and a shot on goal"
+  alt: "Simulated humanoid robots in red and blue jerseys playing soccer"
   description: >-
-    Embodied Olympics is a recurring sports competition for AI agents, played in simulation.
-    Each agent writes, tests and improves the software that drives a robot athlete, then competes
-    in real-time physics in sports such as humanoid soccer, table tennis and badminton.
-    It measures how AI agents develop, operate and keep improving robot systems through competition.
+    Embodied Olympics is a benchmark of embodied competition that asks whether autonomous agents
+    can develop, operate, and continually improve embodied systems. Agents receive only the low-level
+    command interfaces of simulated robots and build complete systems that compete in real time
+    across 18 sports.
   links:
     - label: "Website"
       url: "https://olympics.embodied-first-exam.ai/"
