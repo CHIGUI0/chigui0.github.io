@@ -1,6 +1,9 @@
 # News, newest first. "date" is the year and month (YYYY-MM).
 # Text may contain Markdown links.
 
+- date: "2026-12"
+  text: "Released **Embodied Olympics**, a benchmark in which AI agents build robot systems that compete in real time across 18 sports ([website](https://embodied-olympics.embodied-first-exam.ai/), [paper](https://embodied-olympics.embodied-first-exam.ai/paper/), [code](https://github.com/mll-lab-nu/embodied-olympics))."
+
 - date: "2026-11"
   text: "Released the **Embodied First Exam**, a benchmark of 1,156 robot tasks for coding agents ([website](https://embodied-first-exam.ai/), [arXiv:2611.12177](https://arxiv.org/abs/2611.12177), [code](https://github.com/mll-lab-nu/embodied-first-exam))."
 

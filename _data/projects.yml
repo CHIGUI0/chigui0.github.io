@@ -2,9 +2,9 @@
 # image: path relative to the site root; status: small label on the image.
 
 - title: "Embodied Olympics"
-  url: "https://olympics.embodied-first-exam.ai/"
+  url: "https://embodied-olympics.embodied-first-exam.ai/"
   type: "Benchmark · AI agents × robot sports (simulation)"
-  status: "In progress"
+  status: "Released"
   image: "images/projects/embodied-olympics.jpg"
   alt: "Simulated humanoid robots in red and blue jerseys playing soccer"
   description: >-
@@ -14,7 +14,11 @@
     across 18 sports.
   links:
     - label: "Website"
-      url: "https://olympics.embodied-first-exam.ai/"
+      url: "https://embodied-olympics.embodied-first-exam.ai/"
+    - label: "Paper"
+      url: "https://embodied-olympics.embodied-first-exam.ai/paper/"
+    - label: "Code"
+      url: "https://github.com/mll-lab-nu/embodied-olympics"
 
 - title: "Embodied First Exam"
   url: "https://embodied-first-exam.ai/"
